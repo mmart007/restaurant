@@ -8,7 +8,7 @@ const homeButton = document.querySelector('#home-button');
 const menuButton = document.querySelector('#menu-button');
 const aboutButton = document.querySelector('#about-button');
 
-createHome();
+container.replaceChildren(createHome());
 
 homeButton.addEventListener('click',() =>{
     container.replaceChildren(createHome());
